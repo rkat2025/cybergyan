@@ -1,0 +1,11 @@
+
+{
+  "name": "Cyber Gyan Kosh",
+  "description": "Multi-page educational portal for Cybersecurity, AI and Law.",
+  "tech_stack": [
+    "HTML5",
+    "Tailwind CSS",
+    "CSS3"
+  ],
+  "requestFramePermissions": []
+}

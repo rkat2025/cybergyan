@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Cyber Gyan Kosh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        window.tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+                    colors: { primary: '#6750A4', surface: '#F3EDF7', outline: '#79747E' }
+                }
+            }
+        }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#FFFBFE] text-[#1C1B1F]">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+    <header class="fixed top-0 left-0 right-0 z-[60] bg-white/90 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6">
+            <a href="index.html" class="flex items-center gap-2 font-bold text-xl tracking-tight">
+                <div class="w-10 h-10">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                        <rect x="25" y="75" width="50" height="8" rx="2" fill="#E67E22" />
+                        <rect x="25" y="65" width="50" height="8" rx="2" fill="#3498DB" />
+                        <path d="M50 20C38 20 30 28 30 40V55C30 62 38 68 50 68C62 68 70 62 70 55V40C70 28 62 20 50 20Z" fill="#7F8C8D" />
+                        <path d="M50 20C42 20 35 25 35 35V55C35 60 42 63 50 63C58 63 65 60 65 55V35C65 25 58 20 50 20Z" fill="#ECF0F1" />
+                    </svg>
+                </div>
+                Cyber Gyan Kosh
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-bold text-primary">Home</a>
+                <a href="about.html" class="text-sm font-semibold text-outline hover:text-primary">About</a>
+                <a href="courses.html" class="text-sm font-semibold text-outline hover:text-primary">Courses</a>
+                <a href="team.html" class="text-sm font-semibold text-outline hover:text-primary">Team</a>
+                <a href="faq.html" class="text-sm font-semibold text-outline hover:text-primary">FAQ</a>
+                <a href="contact.html" class="text-sm font-semibold text-outline hover:text-primary">Contact</a>
+                <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold">Join Now</a>
+            </nav>
+            <label for="menu-toggle" class="md:hidden p-2 text-primary cursor-pointer">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </label>
+        </div>
+    </header>
+
+    <div class="fixed inset-0 z-[55] bg-white translate-x-full peer-checked:translate-x-0 transition-transform md:hidden pt-24 px-6 flex flex-col gap-6">
+        <a href="index.html" class="text-2xl font-bold text-primary">Home</a>
+        <a href="about.html" class="text-2xl font-bold">About</a>
+        <a href="courses.html" class="text-2xl font-bold">Courses</a>
+        <a href="team.html" class="text-2xl font-bold">Team</a>
+        <a href="faq.html" class="text-2xl font-bold">FAQ</a>
+        <a href="contact.html" class="text-2xl font-bold">Contact</a>
+    </div>
+
+    <main class="pt-32 pb-20 px-6">
+        <!-- Hero Section -->
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 mb-32">
+            <div class="flex-1 animate-in">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold mb-6">STEPPU EDUCARE PRESENTS</div>
+                <h1 class="text-5xl md:text-8xl font-extrabold text-[#1C1B1F] leading-tight mb-8 tracking-tighter uppercase">
+                    CYBER <br> <span class="text-primary">GYAN KOSH</span>
+                </h1>
+                <p class="text-xl md:text-2xl font-bold text-[#49454F] mb-12 uppercase">
+                    Foundational Certificate Course on <span class="text-primary">Cybersecurity, AI & Law</span>
+                </p>
+                <div class="flex gap-4">
+                    <a href="courses.html" class="bg-primary text-white px-10 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transition-all">Explore Modules</a>
+                    <a href="contact.html" class="border-2 border-primary text-primary px-10 py-4 rounded-full font-bold">Contact Us</a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center animate-in" style="animation-delay: 0.2s">
+                <div class="relative w-full max-w-md aspect-square bg-surface rounded-[80px] flex items-center justify-center shadow-2xl animate-float">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-2/3 h-2/3">
+                        <rect x="25" y="75" width="50" height="8" rx="2" fill="#E67E22" />
+                        <rect x="25" y="65" width="50" height="8" rx="2" fill="#3498DB" />
+                        <path d="M50 20C38 20 30 28 30 40V55C30 62 38 68 50 68C62 68 70 62 70 55V40C70 28 62 20 50 20Z" fill="#7F8C8D" />
+                        <path d="M50 20C42 20 35 25 35 35V55C35 60 42 63 50 63C58 63 65 60 65 55V35C65 25 58 20 50 20Z" fill="#ECF0F1" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <section class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 mb-32">
+            <div class="bg-primary text-white p-12 rounded-[60px] shadow-xl">
+                <h2 class="text-3xl font-bold mb-6 italic">MISSION</h2>
+                <p class="text-xl opacity-90 leading-relaxed">To equip students with essential digital skills and awareness through structured, interactive, and engaging programs that integrate cyber safety, AI understanding, and legal literacy into their learning journey.</p>
+            </div>
+            <div class="bg-[#F3EDF7] p-12 rounded-[60px] shadow-xl">
+                <h2 class="text-3xl font-bold mb-6 italic text-primary">VISION</h2>
+                <p class="text-xl text-[#49454F] leading-relaxed">To make digital literacy and cyber awareness an integral part of school education, fostering a culture of safety, curiosity, and responsibility in the digital space.</p>
+            </div>
+        </section>
+
+        <!-- Why Cyber Awareness -->
+        <section class="max-w-7xl mx-auto py-20">
+            <h2 class="text-4xl md:text-6xl font-extrabold text-center mb-16 uppercase tracking-tighter">Why Cyber <span class="text-primary">Awareness</span></h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-[40px] shadow-sm border border-surface transition-all hover:shadow-xl">
+                    <div class="text-4xl mb-6">1️⃣</div>
+                    <h3 class="font-bold text-xl mb-4 uppercase">Build Cyber Awareness</h3>
+                    <p class="text-outline text-sm">Help students identify common online threats such as phishing, hacking, cyberbullying, and teach safe practices.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[40px] shadow-sm border border-surface transition-all hover:shadow-xl">
+                    <div class="text-4xl mb-6">2️⃣</div>
+                    <h3 class="font-bold text-xl mb-4 uppercase">Promote Safe Habits</h3>
+                    <p class="text-outline text-sm">Encourage responsible use of social media and online platforms while maintaining privacy and protecting personal data.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[40px] shadow-sm border border-surface transition-all hover:shadow-xl">
+                    <div class="text-4xl mb-6">3️⃣</div>
+                    <h3 class="font-bold text-xl mb-4 uppercase">Legal & Ethical Awareness</h3>
+                    <p class="text-outline text-sm">Introduce students to India’s IT Act to make them aware of their digital rights and responsibilities.</p>
+                </div>
+                <div class="bg-white p-8 rounded-[40px] shadow-sm border border-surface transition-all hover:shadow-xl">
+                    <div class="text-4xl mb-6">4️⃣</div>
+                    <h3 class="font-bold text-xl mb-4 uppercase">Digital Citizenship</h3>
+                    <p class="text-outline text-sm">Inculcate values of empathy and accountability online, ensuring a positive digital footprint.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#1C1B1F] text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="font-bold text-xl mb-6">Cyber Gyan Kosh</h4>
+                <p class="text-gray-400 text-sm">An educational initiative by Steppu Educare.</p>
+                <p class="mt-4 text-xs">Email: cybergyankosh@gmail.com</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Quick Navigation</h4>
+                <div class="grid grid-cols-2 gap-2 text-sm text-gray-400">
+                    <a href="index.html" class="hover:text-white">Home</a>
+                    <a href="about.html" class="hover:text-white">About</a>
+                    <a href="courses.html" class="hover:text-white">Courses</a>
+                    <a href="team.html" class="hover:text-white">Team</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Contact Us</h4>
+                <p class="text-gray-400 text-sm">Phone: +91-9999999999</p>
+                <p class="text-gray-400 text-sm">Web: www.steppueducare.com</p>
+            </div>
+        </div>
+    </footer>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

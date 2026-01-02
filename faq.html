@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Cyber Gyan Kosh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        window.tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+                    colors: { primary: '#6750A4', surface: '#F3EDF7', outline: '#79747E' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FFFBFE] text-[#1C1B1F]">
+    <div class="blob blob-3"></div>
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+    <header class="fixed top-0 left-0 right-0 z-[60] bg-white/90 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6">
+            <a href="index.html" class="flex items-center gap-2 font-bold text-xl tracking-tight">
+                <div class="w-10 h-10"><svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full"><rect x="25" y="75" width="50" height="8" rx="2" fill="#E67E22"/><rect x="25" y="65" width="50" height="8" rx="2" fill="#3498DB"/><path d="M50 20C38 20 30 28 30 40V55C30 62 38 68 50 68C62 68 70 62 70 55V40C70 28 62 20 50 20Z" fill="#7F8C8D"/><path d="M50 20C42 20 35 25 35 35V55C35 60 42 63 50 63C58 63 65 60 65 55V35C65 25 58 20 50 20Z" fill="#ECF0F1"/></svg></div>
+                Cyber Gyan Kosh
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-semibold text-outline hover:text-primary">Home</a>
+                <a href="about.html" class="text-sm font-semibold text-outline hover:text-primary">About</a>
+                <a href="courses.html" class="text-sm font-semibold text-outline hover:text-primary">Courses</a>
+                <a href="team.html" class="text-sm font-semibold text-outline hover:text-primary">Team</a>
+                <a href="faq.html" class="text-sm font-bold text-primary">FAQ</a>
+                <a href="contact.html" class="text-sm font-semibold text-outline hover:text-primary">Contact</a>
+                <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold">Join Now</a>
+            </nav>
+            <label for="menu-toggle" class="md:hidden p-2 text-primary cursor-pointer"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></label>
+        </div>
+    </header>
+    <main class="pt-32 pb-20 px-6 max-w-4xl mx-auto animate-in">
+        <h1 class="text-5xl md:text-7xl font-extrabold text-center mb-16 uppercase">Questions</h1>
+        <div class="space-y-6">
+            <details class="group bg-white border border-surface rounded-[40px] overflow-hidden">
+                <summary class="list-none px-10 py-8 flex justify-between items-center font-bold text-2xl cursor-pointer uppercase">Is it for school students?<svg class="w-6 h-6 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+                <div class="px-10 pb-8 text-outline text-lg">Yes, primarily Class 6-12.</div>
+            </details>
+            <details class="group bg-white border border-surface rounded-[40px] overflow-hidden">
+                <summary class="list-none px-10 py-8 flex justify-between items-center font-bold text-2xl cursor-pointer uppercase">Will I get a certificate?<svg class="w-6 h-6 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+                <div class="px-10 pb-8 text-outline text-lg">Yes, a Foundational Certificate from Steppu Educare.</div>
+            </details>
+        </div>
+    </main>
+</body>
+</html>

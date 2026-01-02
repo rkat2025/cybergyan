@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cyber Gyan Kosh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        window.tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+                    colors: { primary: '#6750A4', surface: '#F3EDF7', outline: '#79747E' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FFFBFE] text-[#1C1B1F]">
+    <div class="blob blob-2"></div>
+
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+    <header class="fixed top-0 left-0 right-0 z-[60] bg-white/90 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6">
+            <a href="index.html" class="flex items-center gap-2 font-bold text-xl tracking-tight">
+                <div class="w-10 h-10">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full"><rect x="25" y="75" width="50" height="8" rx="2" fill="#E67E22"/><rect x="25" y="65" width="50" height="8" rx="2" fill="#3498DB"/><path d="M50 20C38 20 30 28 30 40V55C30 62 38 68 50 68C62 68 70 62 70 55V40C70 28 62 20 50 20Z" fill="#7F8C8D"/><path d="M50 20C42 20 35 25 35 35V55C35 60 42 63 50 63C58 63 65 60 65 55V35C65 25 58 20 50 20Z" fill="#ECF0F1"/></svg>
+                </div>
+                Cyber Gyan Kosh
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-sm font-semibold text-outline hover:text-primary">Home</a>
+                <a href="about.html" class="text-sm font-semibold text-outline hover:text-primary">About</a>
+                <a href="courses.html" class="text-sm font-semibold text-outline hover:text-primary">Courses</a>
+                <a href="team.html" class="text-sm font-semibold text-outline hover:text-primary">Team</a>
+                <a href="faq.html" class="text-sm font-semibold text-outline hover:text-primary">FAQ</a>
+                <a href="contact.html" class="text-sm font-bold text-primary">Contact</a>
+                <a href="contact.html" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold">Join Now</a>
+            </nav>
+            <label for="menu-toggle" class="md:hidden p-2 text-primary cursor-pointer">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </label>
+        </div>
+    </header>
+
+    <div class="fixed inset-0 z-[55] bg-white translate-x-full peer-checked:translate-x-0 transition-transform md:hidden pt-24 px-6 flex flex-col gap-6">
+        <a href="index.html" class="text-2xl font-bold">Home</a>
+        <a href="about.html" class="text-2xl font-bold">About</a>
+        <a href="courses.html" class="text-2xl font-bold">Courses</a>
+        <a href="team.html" class="text-2xl font-bold">Team</a>
+        <a href="faq.html" class="text-2xl font-bold">FAQ</a>
+        <a href="contact.html" class="text-2xl font-bold text-primary">Contact</a>
+    </div>
+
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto animate-in">
+        <div class="grid lg:grid-cols-2 gap-20 items-center mb-32">
+            <div>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-10 uppercase">Beyond <span class="text-primary">The Course</span></h1>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="text-3xl">🛡️</div>
+                        <div>
+                            <h4 class="font-bold uppercase mb-2">Cyber Club Setup</h4>
+                            <p class="text-outline text-sm">Established in each partner school to ensure year-round engagement.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-3xl">🏆</div>
+                        <div>
+                            <h4 class="font-bold uppercase mb-2">Competitions & Events</h4>
+                            <p class="text-outline text-sm">Blog writing, essay competitions, debates, hackathons, and quizzes.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-3xl">👨‍🔬</div>
+                        <div>
+                            <h4 class="font-bold uppercase mb-2">Expert Engagement</h4>
+                            <p class="text-outline text-sm">Webinars from police officers, forensic experts, and scientists.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="join" class="bg-primary p-12 rounded-[60px] text-white shadow-2xl relative overflow-hidden">
+                <h2 class="text-4xl font-extrabold mb-8 uppercase italic tracking-tighter">Join Us!</h2>
+                <p class="mb-10 opacity-90">Together, let’s empower you and others to become smart, secure, and responsible digital citizens.</p>
+                <div class="space-y-6">
+                    <div class="bg-white/10 p-6 rounded-3xl">
+                        <h4 class="font-bold mb-1 uppercase text-xs opacity-70">Email</h4>
+                        <p class="text-lg">cybergyankosh@gmail.com</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-3xl">
+                        <h4 class="font-bold mb-1 uppercase text-xs opacity-70">Phone</h4>
+                        <p class="text-lg">+91-9999999999</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-3xl text-center">
+                        <a href="mailto:cybergyankosh@gmail.com" class="block bg-white text-primary py-4 rounded-full font-bold shadow-lg">Submit Interest</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
